@@ -1,9 +1,9 @@
 Du ska få en kort övning i att använda WSL.
 Målet är att skapa en projektmapp, där dina olika projekt kommer att ligga, samt ditt första projekt!
 
-projects/
-├─ hello-world/
-│  ├─ index.js
+projects/  
+├─ hello-world/  
+│  ├─ index.js  
 
 Steg 1: Öppna WSL
 Tryck WIN + Q
