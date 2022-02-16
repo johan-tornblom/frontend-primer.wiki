@@ -1,4 +1,4 @@
-Q: Hur öppnar jag ett kommandofönster med administratörsrättigheter?
+Q: Hur öppnar jag ett kommandofönster med administratörsrättigheter?  
 A:
 1. Tryck win + Q
 1. Skriv `cmd.exe`
